@@ -1,0 +1,11 @@
+{
+  "type": "ton618:frozen_world",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "ton618:frozen_earth",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "ton618:frozen_earth"
+    }
+  }
+}

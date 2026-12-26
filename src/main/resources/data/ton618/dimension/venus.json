@@ -1,0 +1,11 @@
+{
+  "type": "ton618:venus",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "ton618:venus",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "ton618:venus"
+    }
+  }
+}

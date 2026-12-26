@@ -1,0 +1,11 @@
+{
+  "type": "ton618:mars",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "ton618:mars",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "ton618:mars"
+    }
+  }
+}
